@@ -1,0 +1,332 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+.top{
+  display: flex;
+  justify-content: space-between;
+}
+.logo{
+  height: 30px;
+  margin: 10px;
+  margin-right: 3px;
+}
+.logoname{
+  margin-top: 15px;
+  color: #FF69B4;
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.losea{
+  display: flex;
+  gap: 30px;
+}
+.sublosea{
+  display: flex;
+}
+.searchbar{
+  font-size: 1px;
+  height: 15px;
+  width: 80px;
+  padding-left: 2px;
+  border-radius: 50px;
+  margin-top: 15px;
+  background-color: #3D3D3D;
+}
+.subsec{
+  display: flex;
+  gap: 10px;
+  margin-left: 25px;
+}
+.subsec1{
+  font-size: 2px;
+  color: #808080;
+  margin-top: 20px;
+}
+.subsec1:hover{
+  color: #FF69B4;
+}
+.profname{
+  font-size: 2px;
+  color: #808080;
+  margin-top: 3px;
+}
+.profname:hover{
+  color: #FF69B4;
+}
+.profpic{ 
+  height: 15px;
+  border-radius: 50px; 
+}
+.prof{
+  display: flex;
+  gap: 5px;
+  background-color: #3D3D3D;
+  width: fit-content;
+  height: 15px;
+  padding: 3px;
+  border-radius: 50px;
+  margin-top: 15px;
+  margin-right: 10px;
+}
+.prof:hover{
+  background-color: black;
+}
+
+.mainbody{
+  background-color: #3D3D3D;
+  width: calc(100% - 20px);
+  margin: 0 10px;
+  margin-bottom: 10px;
+  height: 765px;
+  border-radius: 10px;
+}
+
+.banner{
+  background-image: url(Gamingbanner.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 120px;
+  position: relative;
+  top: 20px;
+  margin-left: 10px;
+  margin-right: 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 10px;
+}
+.bannertxt1{
+  font-size: 5px;
+  color: white;
+  padding-bottom: 10px;
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.bannertxt2{
+  color: #FFA878;
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  position: relative;
+}
+.bannertxt2::after{
+  position: absolute;
+  content: 'OUR POPULAR';
+  color: white;
+  left: 71px;
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.bannertxt3{
+  color: white;
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.bannertxt4{
+  background-color: #FFA878;
+  font-size: 3px;
+  color: white;
+  width: fit-content;
+  margin-top: 10px;
+  padding: 3px;
+  border-radius: 20px;
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  font-style: normal;
+}
+
+.submainbody1{
+  background-color: #242424;
+  width: calc(100%-20px);
+  margin: 10px;
+  position: relative;
+  top: 30px;
+  border-radius: 10px;
+}
+.submainheading{
+  display: flex;
+  gap: 4px;
+}
+.submainh4{
+  color: white;
+  padding: 10px;
+  padding-right: 0px;
+  position: relative;
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  font-style: normal;
+}
+.submainh4::after{
+  position: absolute;
+  content: '';
+  background-color: white;
+  height: 1px;
+  width: 85px;
+  bottom: 11px;
+  left: 11px;
+}
+.submainh42{
+  color: #FF69B4;
+  padding-top: 10px;
+}
+
+.game1{
+  background-color: #2C2C2C;
+  width: fit-content;
+  padding: 10px;
+  margin-left: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.game2{
+  background-color: #2C2C2C;
+  width: fit-content;
+  padding: 10px;
+  padding-bottom: 10px;
+  margin-left: 10px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+@media screen and (min-width:400px){
+  .game2{
+    margin-bottom: 10px;
+  }
+  .mainbody{
+    height: 620px;
+  }
+}
+.gameimg1{
+  border-radius: 10px;
+}
+.game1txt1{
+  font-size: 3px;
+  color: white;
+}
+.game1txt{
+  display: flex;
+  justify-content: space-between;
+}
+.game1txt2{
+  font-size: 3px;
+  color: #808080;
+  margin-top: 3px;
+}
+.game1txt3, .game2txt3, .game3txt3{
+  font-size: 3px;
+  color: white;
+  margin-top: 3px;
+}
+.games{
+  display: flex;
+  flex-wrap: wrap;
+}
+.disc{
+  background-color: #FF69B4;
+  color: white;
+  width: fit-content;
+  font-size: 3px;
+  padding: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 20px;
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  position: absolute;
+  bottom: -9px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.submainbody2{
+  background-color: #242424;
+  width: calc(100% - 20px);
+  margin: 10px;
+  margin-top: 20px;
+  position: relative;
+  top: 40px;
+  border-radius: 10px;
+}
+
+.imglist1{
+  display: flex;
+  justify-content: space-around;
+}
+.listimg{
+  height: 40px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.listtxtcont{
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+.listtxtcont2{
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+  margin-left: 5px;
+}
+.listtxtcont3{
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+  margin-left: 6px;
+}
+
+.listtxt{
+  display: flex;
+  gap: 5px;
+}
+.listtxt1{
+  color: white;
+  font-size: 2px;
+}
+.listtxt2{
+  font-size: 1px;
+  color: gray;
+}
+.listtxtfir{
+  margin-top: 10px;
+}
+.listbotton{
+  font-size: 1px;
+  color: gray;
+  background-color: #242424;
+  border: solid gray 1px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  padding-left: 6px;
+  padding-right: 6px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+.listbotton2{
+  font-size: 1px;
+  color: #FF69B4;
+  background-color: #242424;
+  border: solid #FF69B4 1px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  padding-left: 6px;
+  padding-right: 6px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
